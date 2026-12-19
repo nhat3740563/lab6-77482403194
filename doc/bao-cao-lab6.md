@@ -12,20 +12,20 @@ Ho ten: Nguyen Ngoc Thien Nhat  MSSV: 77482403194
 
 ## Buoc 3 - Chay flow
 
-- Ten thu muc run:
-- Thoi gian chay (phut):
-- Flow ket thuc voi dong nao:
+- Ten thu muc run: runs/RUN_2026-12-19_09-00-48
+- Thoi gian chay (phut): khoang 1.3 (09:00:48 -> 09:02:08), 74 buoc
+- Flow ket thuc voi dong nao: Flow complete. (truoc do: Check for Magic Illegal Overlap errors clear. / Check for LVS errors clear.)
 
 ## Buoc 4 - Tong hop va timing (CLOCK_PERIOD = 20 ns)
 
 | Chi so | Gia tri |
 |---|---|
-| So cell (instance count) | |
-| Dien tich cell (um^2) | |
-| Dien tich die (um^2) | |
-| Setup worst slack (ns) | |
-| Hold worst slack (ns) | |
-| So vi pham setup / hold | |
+| So cell (instance count) | 735 |
+| Dien tich cell (um^2) | 5793.06 |
+| Dien tich die (um^2) | 14202.6 |
+| Setup worst slack (ns) | 13.283 (goc max_ss_100C_1v60) |
+| Hold worst slack (ns) | 0.1033 (goc min_ff_n40C_1v95) |
+| So vi pham setup / hold | 0 / 0 |
 
 Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
@@ -35,7 +35,7 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 | So vi pham setup | |
 | Goc PVT xau nhat (setup) | |
 
-- Tan so toi da uoc luong (MHz):
+- Tan so toi da uoc luong (MHz): ~149 (chu ky nho nhat = 20 - 13.283 = 6.717 ns; 1000 / 6.717)
 
 ## Buoc 5 - Layout
 
