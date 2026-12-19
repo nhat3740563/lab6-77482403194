@@ -39,12 +39,12 @@ Thu chu ky ngan (CLOCK_PERIOD = .... ns):
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um): 113.935 x 124.655 (DIEAREA (0 0) (113935 124655), don vi 1/1000 um) = 14202.6 um^2, khop die__area buoc 4
+- Mo ta ngan: cell dat o dau, duong nguon, cay clock: chan I/O nam doc bien die (met2 o canh tren/duoi, met3 o canh trai/phai); 37 hang cell chuan cung chieu cao xep ngang; nguon VPWR/VGND chay ngang theo moi hang tren met1, 2 dai nguon lon met4 chay doc, met5 trong vi die (114x125 um) nho hon khoang cach dai nguon 153 um; huong day: met1 ngang, met2 doc, met3 ngang, met4 doc (xen ke, noi nhau bang via); cay clock: 9 clock buffer + 7 clock inverter
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic: 0 (magic__drc_error__count); router cung 0 sau 5 vong (116 -> 40 -> 59 -> 1 -> 0)
+- So loi DRC KLayout: 0 (klayout__drc_error__count)
+- Dong ket luan cua Netgen LVS: Circuits match uniquely. (layout va netlist deu 607 devices, 637 nets)
+- So vi pham antenna: 0 net, 0 pin (khong can diode antenna)
